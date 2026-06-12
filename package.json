@@ -1,0 +1,25 @@
+{
+  "name": "luvv-mcp",
+  "version": "1.0.0",
+  "description": "Luvv-MCP — 前端安全分析引擎，为 AI 提供站点嗅探、泄露扫描、漏洞审计、指纹扫描、代码资产采集能力",
+  "type": "module",
+  "main": "src/index.js",
+  "bin": {
+    "luvv-mcp": "./src/index.js"
+  },
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "node --test tests/*.test.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0"
+  },
+  "optionalDependencies": {
+    "playwright": "^1.45.0"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "author": "AegisScope",
+  "license": "MIT"
+}
