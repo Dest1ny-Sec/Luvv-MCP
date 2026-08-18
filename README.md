@@ -64,6 +64,8 @@
 
 ## 它不是 Burp 替代品，而是**把前端安全能力包成 MCP 工具**
 
+传统前端安全工具是 GUI：Burp / Wappalyzer 切来切去。Luvv-MCP **把 5 个核心能力（嗅探 / 指纹 / 泄露 / 漏洞审计 / 资产采集）包成 MCP 工具**，让 AI 直接调用。你不再需要切 GUI，直接对 AI 说"看看 example.com 用了什么"。
+
 - **7,183** 嗅探规则 + **11,596** 指纹规则 + **60+** 泄露检测
 - 接入 Claude Code / Cursor / 任何支持 MCP 的客户端，**AI 直接调用**
 - 不需要切到 Burp / Wappalyzer 之类的 GUI — 直接对 AI 说 "看看 example.com 用了什么"
