@@ -1,17 +1,32 @@
 <div align="center">
 
-<!-- Banner: AI 紫渐变（暗紫→紫→淡紫→粉紫） + rect（锐利方块感） -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0a0118,30:5B2A86,70:9D4EDD,100:C77DFF&height=240&section=header&text=Luvv-MCP&fontSize=72&fontColor=ffffff&fontAlignY=40&desc=AI%20%E5%8E%9F%E7%94%9F%E7%9A%84%E5%89%8D%E7%AB%AF%E5%AE%89%E5%85%A8%E5%88%86%E6%9E%90%E5%BC%95%E6%93%8E&descSize=18&descColor=C77DFF&animation=twinkling" />
+<div style="background: #0B0E14; padding: 56px 64px 40px 64px; border-radius: 8px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif; color: #F5F1E8;">
+
+<h1 style="font-size: 64px; font-weight: 800; color: #F5F1E8; margin: 0 0 16px 0; letter-spacing: 0.5px;">Luvv-MCP</h1>
+
+<p style="font-size: 22px; color: #C9C5BC; margin: 0 0 4px 0; font-weight: 600;">AI 原生的前端安全分析引擎</p>
+<p style="font-size: 16px; color: #8A93A6; margin: 0 0 28px 0; font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;">AI-native front-end security analysis engine</p>
+
+<p style="font-size: 20px; margin: 0 0 24px 0; line-height: 1.6;"><span style="color:#8A93A6; font-weight:400; font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;">装 MCP</span>&nbsp;&nbsp;<span style="color:#5C6370; font-weight:400; font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;">→</span>&nbsp;&nbsp;<span style="color:#8A93A6; font-weight:400; font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;">提问</span>&nbsp;&nbsp;<span style="color:#5C6370; font-weight:400; font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;">→</span>&nbsp;&nbsp;<span style="color:#C77DFF; font-weight:700; font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;">AI 嗅探</span>&nbsp;&nbsp;<span style="color:#5C6370; font-weight:400; font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;">→</span>&nbsp;&nbsp;<span style="color:#8A93A6; font-weight:400; font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;">出报告</span></p>
+
+<p style="font-size: 16px; color: #8A93A6; margin: 0 0 28px 0; line-height: 1.7;">把站点嗅探 / 泄露扫描 / 漏洞审计包成 MCP 工具，AI 直接调用。</p>
+
+<p style="font-size: 14px; color: #5C6370; margin: 0; font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; letter-spacing: 0.5px;">
+<strong style="color:#C77DFF;">7,183</strong> 嗅探 &nbsp;·&nbsp; <strong style="color:#C77DFF;">11,596</strong> 指纹 &nbsp;·&nbsp; <strong style="color:#C77DFF;">60+</strong> 泄露
+</p>
+
+<p style="font-size: 13px; color: #5C6370; margin: 8px 0 0 0; font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;">Node.js · MCP 协议 · 7,183 嗅探规则</p>
+
+</div>
 
 <br/>
 
-<!-- 副标题 + 关键指标 -->
-<div style="background: #0a0118; padding: 32px 40px; border-radius: 0 0 16px 16px; margin: -8px 0 24px 0; text-align: center;">
-  <img src="https://readme-typing-svg.herokuapp.com/?font=Fira+Code&size=28&weight=600&duration=2800&pause=1800&color=C77DFF&center=true&vCenter=true&repeat=true&width=900&height=70&lines=%E2%80%9C%E5%B8%AE%E6%88%91%E5%AE%A1%E8%AE%A1%E8%BF%99%E4%B8%AA%E7%BD%91%E7%AB%99%E2%80%9D%20%E2%86%92%20%E5%AE%8C%E6%95%85" alt="" />
-  <p style="color: #FFB3D9; font-size: 18px; letter-spacing: 4px; font-family: 'Fira Code', monospace; font-style: italic; margin: 16px 0 0; font-weight: 300;">
-    <strong style="color: #fff;">7,183</strong> 嗅探规则 &nbsp;·&nbsp; <strong style="color: #fff;">11,596</strong> 指纹规则 &nbsp;·&nbsp; <strong style="color: #fff;">60+</strong> 泄露规则
-  </p>
+## stacks
+
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=javascript,typescript,nodejs,regex,linux,docker,git,vscode" alt="stacks" />
 </div>
+
 
 </div>
 
