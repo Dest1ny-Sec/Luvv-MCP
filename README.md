@@ -1,27 +1,44 @@
 <div align="center">
 
-<div style="background: #0B0E14; padding: 56px 64px 40px 64px; border-radius: 8px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif; color: #F5F1E8;">
+<table style="background: #0B0E14; padding: 48px 56px; border-radius: 8px; color: #F5F1E8; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif; width: 100%; border-collapse: separate; border-spacing: 0;">
+<tr>
+<td style="width: 60%; vertical-align: top; padding-right: 24px;">
 
-<h1 style="font-size: 64px; font-weight: 800; color: #F5F1E8; margin: 0 0 16px 0; letter-spacing: 0.5px;">Luvv-MCP</h1>
+<h1 style="font-size: 60px; font-weight: 800; color: #F5F1E8; margin: 0 0 12px 0; letter-spacing: 0.5px; line-height: 1.1;">Luvv-MCP</h1>
 
 <p style="font-size: 22px; color: #C9C5BC; margin: 0 0 4px 0; font-weight: 600;">AI 原生的前端安全分析引擎</p>
-<p style="font-size: 16px; color: #8A93A6; margin: 0 0 28px 0; font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;">AI-native front-end security analysis engine</p>
+<p style="font-size: 16px; color: #8A93A6; margin: 0 0 8px 0; font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;">7,183 嗅探 · 11,596 指纹 · 60+ 泄露</p>
+<p style="font-size: 14px; color: #5C6370; margin: 0 0 24px 0; font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;">AI-native front-end security engine</p>
 
-<p style="font-size: 20px; margin: 0 0 24px 0; line-height: 1.6;"><span style="color:#8A93A6; font-weight:400; font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;">装 MCP</span>&nbsp;&nbsp;<span style="color:#5C6370; font-weight:400; font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;">→</span>&nbsp;&nbsp;<span style="color:#8A93A6; font-weight:400; font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;">提问</span>&nbsp;&nbsp;<span style="color:#5C6370; font-weight:400; font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;">→</span>&nbsp;&nbsp;<span style="color:#C77DFF; font-weight:700; font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;">AI 嗅探</span>&nbsp;&nbsp;<span style="color:#5C6370; font-weight:400; font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;">→</span>&nbsp;&nbsp;<span style="color:#8A93A6; font-weight:400; font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;">出报告</span></p>
+<p style="font-size: 20px; margin: 0 0 20px 0; line-height: 1.5;"><span style="color:#8A93A6; font-weight:400; font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;">装 MCP</span>&nbsp;&nbsp;<span style="color:#5C6370; font-weight:400; font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;">→</span>&nbsp;&nbsp;<span style="color:#8A93A6; font-weight:400; font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;">提问</span>&nbsp;&nbsp;<span style="color:#5C6370; font-weight:400; font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;">→</span>&nbsp;&nbsp;<span style="color:#C77DFF; font-weight:700; font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;">AI 嗅探</span>&nbsp;&nbsp;<span style="color:#5C6370; font-weight:400; font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;">→</span>&nbsp;&nbsp;<span style="color:#8A93A6; font-weight:400; font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;">出报告</span></p>
 
-<p style="font-size: 16px; color: #8A93A6; margin: 0 0 28px 0; line-height: 1.7;">把站点嗅探 / 泄露扫描 / 漏洞审计包成 MCP 工具，AI 直接调用。</p>
+<p style="font-size: 16px; color: #8A93A6; margin: 0 0 28px 0; line-height: 1.7;">站点嗅探 / 泄露扫描 / 漏洞审计包成 MCP 工具，AI 直接调用。</p>
 
-<p style="font-size: 14px; color: #5C6370; margin: 0; font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; letter-spacing: 0.5px;">
-<strong style="color:#C77DFF;">7,183</strong> 嗅探 &nbsp;·&nbsp; <strong style="color:#C77DFF;">11,596</strong> 指纹 &nbsp;·&nbsp; <strong style="color:#C77DFF;">60+</strong> 泄露
-</p>
+<p style="font-size: 13px; color: #5C6370; margin: 0; font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; letter-spacing: 0.3px;">Node.js · MCP 协议 · 5 个工具</p>
+<p style="font-size: 13px; color: #5C6370; margin: 6px 0 0 0; font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; letter-spacing: 0.3px;">7,183 嗅探规则 · 11,596 指纹 · 60+ 泄露</p>
 
-<p style="font-size: 13px; color: #5C6370; margin: 8px 0 0 0; font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;">Node.js · MCP 协议 · 7,183 嗅探规则</p>
+</td>
+<td style="width: 40%; vertical-align: top;">
 
+<div style="background: #10141D; border: 1.5px solid #3A4150; border-radius: 10px; padding: 14px 18px 18px 18px; font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 14px; line-height: 1.5;">
+
+<div style="display: flex; align-items: center; gap: 6px; padding-bottom: 10px; border-bottom: 1px solid #1A2130; margin-bottom: 12px;">
+<span style="width: 9px; height: 9px; border-radius: 50%; background: #5C6370;"></span>
+<span style="width: 9px; height: 9px; border-radius: 50%; background: #5C6370;"></span>
+<span style="width: 9px; height: 9px; border-radius: 50%; background: #C77DFF;"></span>
+<span style="color: #5C6370; font-size: 12px; margin-left: 10px;">luvv-mcp · frontend audit</span>
 </div>
+
+<div style="color:#F5F1E8; font-weight:400;">$ mcp call luvv sniff --target example.com</div><div style="color:#8A93A6; font-weight:400;">[sniff] 检测到 7 项技术栈</div><div style="color:#8A93A6; font-weight:400;">        nginx 1.21 · vue.js 3.2</div><div style="color:#8A93A6; font-weight:400;">        cloudflare · webpack 5</div><div style="color:#F5F1E8; font-weight:400;">$ mcp call luvv leak --target example.com/app.js</div><div style="color:#8A93A6; font-weight:400;">[leak] 3 个泄露风险</div><div style="color:#8A93A6; font-weight:400;">       AWS_SECRET_KEY (L29)</div><div style="color:#8A93A6; font-weight:400;">       Google Maps API (L114)</div><div style="color:#C77DFF; font-weight:700;">[!] 3 critical · 已通知 AI</div><div style="color:#F5F1E8; font-weight:400;">$ ▮</div>
+</div>
+
+</td>
+</tr>
+</table>
 
 <br/>
 
-## stacks
+
 
 <div align="center">
   <img src="https://skillicons.dev/icons?i=javascript,typescript,nodejs,regex,linux,docker,git,vscode" alt="stacks" />
