@@ -1,3 +1,26 @@
+# dependencies
 node_modules/
+
+# build / cache
+dist/
+.cache/
 *.log
+npm-debug.log*
+
+# env
+.env
+.env.local
+
+# editor / OS
 .DS_Store
+.vscode/
+.idea/
+
+# test artifacts
+coverage/
+.nyc_output/
+
+# playwright (optional dependency)
+.playwright/
+test-results/
+playwright-report/
